@@ -55,7 +55,8 @@ export function pageMetadata({
   const socialTitle = `${title} — ${SITE_NAME}`;
 
   return {
-    title,
+    // Drop the template suffix when it would push the title past what search results show
+    title: title.length > 50 ? { absolute: title } : title,
     description,
     keywords,
     alternates: { canonical: url, types: RSS_FEED },
