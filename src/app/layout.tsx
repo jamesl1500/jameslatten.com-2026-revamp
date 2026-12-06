@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import GoogleTagManager from "@/components/GoogleTagManager";
 import { RSS_FEED, X_HANDLE } from "@/lib/seo";
 import "./globals.css";
 
@@ -91,6 +92,7 @@ export default function RootLayout({
       <body className="bg-white text-black overflow-x-hidden">
         {children}
         <Analytics />
+        <GoogleTagManager />
       </body>
     </html>
   );
