@@ -5,14 +5,14 @@ import { motion, useInView } from "framer-motion";
 import Image from "next/image";
 
 const tags = [
-  "React",
   "TypeScript",
+  "React",
   "Next.js",
-  "AWS",
-  "Node.js",
-  "PHP",
   "Java",
+  "Spring Boot",
+  "PHP",
   "Python",
+  "AWS",
   "REST APIs",
   "CI/CD",
 ];
@@ -78,30 +78,23 @@ export default function About() {
               className="flex flex-col gap-5 text-black/65 leading-relaxed text-[15px]"
             >
               <p>
-                Results-driven Software Engineer with 4+ years of experience building
-                scalable web applications and cloud-based systems. My background spans
-                full-stack development, from pixel-perfect frontends in React and
-                TypeScript to robust backend services with PHP, Python, and Java.
+                I&apos;m a full-stack software engineer with 3+ years of experience
+                building production web applications in banking and e-commerce, using
+                TypeScript, React, Java/Spring Boot, PHP, and AWS.
               </p>
               <p>
-                Currently serving as a Software Engineer in the Technology Development
-                Program at PNC Bank,
-                where I work on highly complex distributed systems serving millions of
-                customers. I apply Data Structures and Algorithms to achieve measurable
-                performance improvements, including a 30% boost in system throughput
-                and a 15% reduction in processing time.
+                I&apos;m a Software Engineer in the Technology Development Program at
+                PNC Bank, and previously built the membership and e-commerce platform
+                for the American Marketing Association.
               </p>
               <p>
-                Experienced in Agile environments, CI/CD pipelines, and modern version
-                control workflows using Git, GitHub, and Bitbucket. I am also the
-                founder of Foundry Frame, a creative web design agency based in Ohio,
-                where I translate engineering expertise into client-facing digital
-                experiences.
+                I also build and ship products end to end, including six live web
+                products using React, Next.js, Python, Supabase, AWS, and LLM APIs,
+                and I run Foundry Frame, a web studio for small businesses.
               </p>
               <p>
-                Adept at leveraging AI tools including GitHub Copilot, OpenAI, and
-                Claude to accelerate development and build intelligent, scalable
-                solutions.
+                I hold an M.S. in Information Technology (Product Management),
+                completed December 2026.
               </p>
             </motion.div>
 

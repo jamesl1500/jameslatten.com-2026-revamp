@@ -8,7 +8,7 @@ import { experiences } from "@/lib/experience";
 
 export const metadata: Metadata = pageMetadata({
   title: "Experience",
-  description: "Professional experience of Software Engineer James Latten, from distributed banking systems at PNC Bank to commerce platforms at the American Marketing Association.",
+  description: "Professional experience of Software Engineer James Latten, at PNC Bank, Foundry Frame, and the American Marketing Association.",
   path: "/experience",
 });
 
@@ -18,7 +18,7 @@ export default function ExperiencePage() {
     "@type": "CollectionPage",
     name: "Experience",
     url: "https://www.jameslatten.com/experience",
-    description: "Professional experience of Software Engineer James Latten, from distributed banking systems at PNC Bank to commerce platforms at the American Marketing Association.",
+    description: "Professional experience of Software Engineer James Latten, at PNC Bank, Foundry Frame, and the American Marketing Association.",
     mainEntity: {
       "@type": "ItemList",
       itemListElement: experiences.map((experience, index) => ({

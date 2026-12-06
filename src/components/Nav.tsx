@@ -5,10 +5,9 @@ import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 
 const navLinks = [
-  { href: "/#about", label: "About" },
-  { href: "/experience", label: "Experience" },
+  { href: "/services", label: "Services" },
   { href: "/projects", label: "Projects" },
-  { href: "/#skills", label: "Skills" },
+  { href: "/experience", label: "Experience" },
   { href: "/education", label: "Education" },
   { href: "/blog", label: "Blog" },
   { href: "/#contact", label: "Contact" },
@@ -65,7 +64,7 @@ export default function Nav() {
           </Link>
 
           {/* Desktop navigation */}
-          <nav className="hidden md:flex items-center gap-10" aria-label="Main navigation">
+          <nav className="hidden lg:flex items-center gap-8" aria-label="Main navigation">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -78,7 +77,7 @@ export default function Nav() {
           </nav>
 
           {/* Desktop CTA */}
-          <div className="hidden md:flex items-center gap-4">
+          <div className="hidden lg:flex items-center gap-4">
             <a
               href="/james-latten-resume.pdf"
               target="_blank"
@@ -88,7 +87,7 @@ export default function Nav() {
               Resume
             </a>
             <Link
-              href="/#contact"
+              href="/hire"
               className="text-xs tracking-widest uppercase px-5 py-2.5 border border-black hover:bg-black hover:text-white transition-colors"
             >
               Hire Me
@@ -98,7 +97,7 @@ export default function Nav() {
           {/* Mobile hamburger */}
           <button
             onClick={() => setMenuOpen((prev) => !prev)}
-            className="md:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5"
+            className="lg:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5"
             aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
             aria-expanded={menuOpen}
           >
@@ -156,7 +155,10 @@ export default function Nav() {
               transition={{ delay: 0.55, duration: 0.4 }}
               className="mt-16 flex flex-col gap-2"
             >
-              <p className="text-xs tracking-widest uppercase text-white/30">Get In Touch</p>
+              <Link href="/hire" onClick={closeMenu} className="text-sm text-white">
+                Hire me for contract work
+              </Link>
+              <p className="text-xs tracking-widest uppercase text-white/30 mt-4">Get In Touch</p>
               <a
                 href="mailto:hello@jameslatten.com"
                 className="text-sm text-white/60 hover:text-white transition-colors"

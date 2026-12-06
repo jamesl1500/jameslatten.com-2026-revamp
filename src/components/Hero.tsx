@@ -5,9 +5,9 @@ import Link from "next/link";
 import HeroBackground from "@/components/HeroBackground";
 
 const stats = [
-  { value: "4+", label: "Years Experience" },
-  { value: "2", label: "Companies" },
-  { value: "30%", label: "Performance Gains" },
+  { value: "3+", label: "Years Experience" },
+  { value: "6", label: "Live Products" },
+  { value: "25%", label: "Revenue Growth at AMA" },
   { value: "90%", label: "Client Retention" },
 ];
 
@@ -56,32 +56,29 @@ export default function Hero() {
               </p>
               <span className="inline-flex items-center gap-2 text-[11px] tracking-widest uppercase text-white/70 border border-white/20 rounded-full px-3 py-1">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-                Open to New Opportunities
+                Available for Contract Work
               </span>
             </motion.div>
           </div>
 
-          {/* Headline */}
-          <h1 className="contents">
-            {/* Headline line one */}
-            <div className="overflow-hidden">
+          {/* Headline: spans only, since a heading cannot contain divs */}
+          <h1 className="mb-12">
+            <span className="block overflow-hidden">
               <motion.span
                 variants={lineVariants}
                 className="block text-[clamp(3.5rem,11vw,10rem)] font-black leading-[0.9] tracking-[-0.03em] text-white"
               >
                 James
               </motion.span>
-            </div>
-
-            {/* Headline line two */}
-            <div className="overflow-hidden mb-12">
+            </span>{" "}
+            <span className="block overflow-hidden">
               <motion.span
                 variants={lineVariants}
                 className="block text-[clamp(3.5rem,11vw,10rem)] font-black leading-[0.9] tracking-[-0.03em] text-white/20"
               >
                 Latten.
               </motion.span>
-            </div>
+            </span>
           </h1>
 
           {/* Description and CTAs */}
@@ -91,9 +88,9 @@ export default function Hero() {
                 variants={lineVariants}
                 className="text-base md:text-lg text-white/55 leading-relaxed"
               >
-                Full-stack engineer specialising in React, TypeScript, and cloud-based
-                systems. Currently building distributed systems at PNC Bank used by
-                millions of customers.
+                Full-stack software engineer building production web applications
+                with TypeScript, React, Java/Spring Boot, PHP, and AWS, in banking,
+                e-commerce, and my own live products.
               </motion.p>
             </div>
 
@@ -103,16 +100,16 @@ export default function Hero() {
                 className="flex flex-col sm:flex-row gap-3"
               >
                 <Link
-                  href="#experience"
+                  href="/projects"
                   className="text-xs tracking-widest uppercase px-8 py-4 bg-white text-black hover:bg-white/85 transition-colors text-center"
                 >
                   View Work
                 </Link>
                 <Link
-                  href="#contact"
+                  href="/hire"
                   className="text-xs tracking-widest uppercase px-8 py-4 border border-white/25 text-white hover:border-white hover:bg-white/5 transition-colors text-center"
                 >
-                  Get In Touch
+                  Hire Me
                 </Link>
               </motion.div>
             </div>

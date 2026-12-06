@@ -3,6 +3,7 @@ import createMDX from "@next/mdx";
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  poweredByHeader: false,
   pageExtensions: ["ts", "tsx", "md", "mdx"],
   experimental: {
     agentUpgrade: "latest",
@@ -17,8 +18,6 @@ const nextConfig: NextConfig = {
           { key: "X-Content-Type-Options", value: "nosniff" },
           // Prevent clickjacking
           { key: "X-Frame-Options", value: "DENY" },
-          // Legacy XSS protection for older browsers
-          { key: "X-XSS-Protection", value: "1; mode=block" },
           // Control referrer information sent with requests
           {
             key: "Referrer-Policy",
