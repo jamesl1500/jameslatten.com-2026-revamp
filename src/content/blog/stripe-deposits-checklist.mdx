@@ -1,0 +1,32 @@
+export const metadata = {
+  title: "Taking Deposits Online: A Stripe Checklist for Service Businesses",
+  description:
+    "What to decide, and what your developer should handle, before you start collecting booking deposits through Stripe.",
+  date: "2026-12-05",
+  tags: ["Stripe", "Payments", "Small Business"],
+};
+
+Asking for a deposit at booking is a common way to cut down on no-shows. The code is the smaller half. The decisions come first.
+
+## Decide your policy
+
+- Is the deposit a fixed amount or a percentage?
+- Is it refundable, and until when?
+- What happens if you cancel?
+- Does it come off the final invoice?
+
+Write the answers where customers will see them before they pay. Check any rules that apply to deposits in your state and trade.
+
+## What your developer should handle
+
+- **Confirm payment from Stripe's webhooks,** not from the customer landing on a success page. People close tabs.
+- **Verify webhook signatures,** so nobody can fake a payment notice.
+- **Handle repeated events safely.** Stripe can deliver the same event more than once.
+- **Calculate prices on the server,** never from a value the browser sends.
+- **Keep secret keys on the server** and out of your repository.
+
+## Test the unhappy paths
+
+Use Stripe's test mode to try a declined card, a refund, and a customer who abandons checkout. Then check what your calendar shows after each one.
+
+If you are building booking and payments, [I can help](/services/saas-mvp-development).
