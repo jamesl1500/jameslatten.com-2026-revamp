@@ -3,104 +3,56 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 
-const marqueeItems = [
-  "React",
-  "TypeScript",
-  "JavaScript",
-  "Next.js",
-  "PHP",
-  "Python",
-  "Java",
-  "C#",
-  "AWS",
-  "Node.js",
-  "MySQL",
-  "PostgreSQL",
-  "Git",
-  "CI/CD",
-  "REST APIs",
-  "WordPress",
-  "Laravel",
-  "Spring Boot",
-  "Angular",
-  "Linux",
-  "HTML5",
-  "CSS3",
-  "SASS",
-  "ASP.NET",
-];
-
 const skillCategories = [
   {
-    title: "Frontend",
-    skills: [
-      "HTML5 / CSS3",
-      "JavaScript (ES2024+)",
-      "TypeScript",
-      "React",
-      "Next.js",
-      "Angular",
-      "SASS / SCSS",
-      "Tailwind CSS",
-    ],
+    title: "Languages",
+    skills: ["TypeScript", "JavaScript", "Java", "PHP", "Python", "C#", "SQL", "HTML / CSS"],
   },
   {
-    title: "Backend",
+    title: "Frontend",
+    skills: ["React", "Next.js", "Angular", "Vue", "SASS / SCSS", "Responsive UI"],
+  },
+  {
+    title: "Backend and Data",
     skills: [
-      "PHP / Laravel",
-      "Python / Django / Flask",
-      "Java / Spring Boot",
-      "C# / ASP.NET",
       "Node.js",
+      "FastAPI",
+      "Spring Boot",
+      "Laravel",
+      "ASP.NET",
       "REST APIs",
       "Microservices",
-      "CI/CD Pipelines",
-    ],
-  },
-  {
-    title: "Databases",
-    skills: [
-      "MySQL",
       "PostgreSQL",
-      "SQL",
-      "NoSQL",
-      "Relational Databases",
+      "MySQL",
+      "Supabase",
     ],
   },
   {
-    title: "Cloud and Tools",
+    title: "Cloud and Infrastructure",
+    skills: ["AWS (serverless, hosting)", "Vercel", "Docker", "Kubernetes", "Terraform", "Kafka", "Redis"],
+  },
+  {
+    title: "Tooling and Practices",
     skills: [
-      "AWS (EC2, S3, Lambda)",
+      "CI/CD",
       "Git / GitHub / Bitbucket",
-      "Linux / Ubuntu / UNIX",
-      "IIS / Windows Server",
+      "Linux / Unix",
       "Agile / Scrum",
-      "Object-Oriented Programming",
-      "Performance Tuning",
-      "Root Cause Analysis",
+      "Code review",
+      "Testing",
+      "System design",
     ],
   },
   {
-    title: "Integrations",
-    skills: [
-      "WooCommerce",
-      "Stripe / PayPal",
-      "LearnDash LMS",
-      "Advanced Custom Fields",
-      "WordPress API",
-    ],
+    title: "AI",
+    skills: ["Claude API", "OpenAI API", "LLM integration", "GitHub Copilot"],
   },
-  {
-    title: "AI and Machine Learning",
-    skills: [
-      "GitHub Copilot",
-      "OpenAI API",
-      "Claude / Anthropic",
-      "ChatGPT",
-      "AI-assisted development",
-      "ML-powered solutions",
-    ],
-  },
+];
+
+const marqueeItems = [
+  "TypeScript", "React", "Next.js", "Java", "Spring Boot", "Python", "FastAPI", "PHP",
+  "C#", "Angular", "Vue", "Node.js", "PostgreSQL", "MySQL", "Supabase", "AWS",
+  "Docker", "Kubernetes", "Terraform", "Kafka", "Redis", "Claude API",
 ];
 
 function Marquee() {

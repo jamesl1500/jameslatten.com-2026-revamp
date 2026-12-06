@@ -93,6 +93,9 @@ function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-5 max-w-xl">
+      {/* Honeypot: people never see it, bots tick it and Web3Forms rejects them */}
+      <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />
+
       <div className="grid sm:grid-cols-2 gap-5">
         <div className="flex flex-col gap-2">
           <label htmlFor="name" className="text-xs tracking-widest uppercase text-white/40">

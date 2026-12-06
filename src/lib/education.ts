@@ -11,17 +11,14 @@ export type Education = {
 export const education: Education[] = [
   {
     slug: "wgu-information-technology-ms",
-    degree: "Master of Science, Information Technology",
+    degree: "Master of Science, Information Technology (Product Management)",
     institution: "Western Governors University",
     location: "Salt Lake City, Utah",
     year: "2026",
     type: "Degree",
     highlights: [
-      "Advanced coursework in information technology",
-      "Networking, security, and cloud computing",
-      "Software development and project management",
-      "Data analysis and database management",
-      "Project management and leadership skills"
+      "Product management specialization",
+      "Completed January 2026 to December 2026",
     ],
   },
   {

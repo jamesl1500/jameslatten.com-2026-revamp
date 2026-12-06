@@ -7,8 +7,14 @@ import Skills from "@/components/Skills";
 import Education from "@/components/Education";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import ServicesTeaser from "@/components/ServicesTeaser";
+import type { Metadata } from "next";
 import { education } from "@/lib/education";
-import { PERSON_ID, SITE_URL, SOCIAL_PROFILES, WEBSITE_ID } from "@/lib/seo";
+import { PERSON_ID, RSS_FEED, SITE_URL, SOCIAL_PROFILES, WEBSITE_ID } from "@/lib/seo";
+
+export const metadata: Metadata = {
+  alternates: { canonical: SITE_URL, types: RSS_FEED },
+};
 
 const personSchema = {
   "@type": "Person",
@@ -21,7 +27,7 @@ const personSchema = {
   telephone: "+12168897822",
   jobTitle: "Software Engineer, Technology Development Program",
   description:
-    "Full-stack Software Engineer with 4+ years of experience building scalable web applications and cloud-based systems using React, TypeScript, PHP, AWS, and more.",
+    "Full-stack software engineer with 3+ years building production web applications in banking and e-commerce using TypeScript, React, Java/Spring Boot, PHP, and AWS.",
   image: `${SITE_URL}/avatar.jpg`,
   address: {
     "@type": "PostalAddress",
@@ -77,7 +83,9 @@ const personSchema = {
     "Angular",
     "Full Stack Development",
     "Cloud Computing",
-    "Machine Learning",
+    "LLM integration",
+    "FastAPI",
+    "Supabase",
   ],
   sameAs: [
     SOCIAL_PROFILES.github,
@@ -128,6 +136,7 @@ export default function Home() {
         <About />
         <Experience />
         <Projects />
+        <ServicesTeaser />
         <Education />
         <Skills />
         <Contact />
