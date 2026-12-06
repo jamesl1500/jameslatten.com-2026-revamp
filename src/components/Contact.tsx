@@ -7,6 +7,14 @@ import { SOCIAL_PROFILES } from "@/lib/seo";
 
 type FormStatus = "idle" | "submitting" | "success" | "error";
 
+// Tag Manager listens for this. Never add form values: analytics must not receive
+// names, email addresses, or message text.
+function trackLead() {
+  const w = window as Window & { dataLayer?: object[] };
+  w.dataLayer = w.dataLayer || [];
+  w.dataLayer.push({ event: "generate_lead", form_location: window.location.pathname });
+}
+
 const contactDetails = [
   {
     label: "Email",
@@ -69,6 +77,7 @@ function ContactForm() {
 
       if (result.success) {
         setStatus("success");
+        trackLead();
         form.reset();
       } else {
         setStatus("error");
