@@ -18,7 +18,10 @@ export const education: Education[] = [
     type: "Degree",
     highlights: [
       "Product management specialization",
-      "Completed January 2026 to December 2026",
+      "Software engineering",
+      "Team leading and management",
+      "Agile project management",
+      "December 2026",
     ],
   },
   {
