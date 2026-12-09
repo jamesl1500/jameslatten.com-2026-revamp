@@ -24,7 +24,16 @@ export const projects: Project[] = [
     ],
     year: "2026",
     role: "Founder & Full-Stack Developer",
-    tags: ["React", "Next.js", "TypeScript", "Python", "FastAPI", "PostgreSQL", "AWS", "Stripe"],
+    tags: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "AWS",
+      "Stripe",
+    ],
     links: {
       live: "https://www.binxportal.com",
     },
@@ -32,7 +41,8 @@ export const projects: Project[] = [
   {
     slug: "swathbook",
     title: "Swathbook",
-    tagline: "Booking, payments, and route planning for field service businesses.",
+    tagline:
+      "Booking, payments, and route planning for field service businesses.",
     description: [
       "Swathbook is a booking, payments, and route-planning app for field service businesses.",
       "Businesses share booking links, collect deposits and send invoices through Stripe, and put the day's stops in order.",
@@ -48,7 +58,8 @@ export const projects: Project[] = [
   {
     slug: "foundry-frame",
     title: "Foundry Frame",
-    tagline: "Web studio site and admin CMS with AI-powered lead generation and audits.",
+    tagline:
+      "Web studio site and admin CMS with AI-powered lead generation and audits.",
     description: [
       "Foundry Frame is the web studio I founded, delivering React, Next.js, and TypeScript sites for small businesses with a 90% client retention rate.",
       "I built the studio's website and admin CMS with Stripe checkout, an AI chat assistant, and automated website audits using PageSpeed and Claude.",
@@ -56,7 +67,15 @@ export const projects: Project[] = [
     ],
     year: "2026",
     role: "Founder & Creative Director",
-    tags: ["Next.js", "React", "TypeScript", "Supabase", "Claude API", "Stripe", "Vercel"],
+    tags: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase",
+      "Claude API",
+      "Stripe",
+      "Vercel",
+    ],
     links: {
       live: "https://www.foundryframe.com",
       github: "https://github.com/jamesl1500/foundryframe.com-web",
@@ -65,7 +84,8 @@ export const projects: Project[] = [
   {
     slug: "syllaplan",
     title: "Syllaplan",
-    tagline: "AI-powered syllabus parser that turns course PDFs into calendars.",
+    tagline:
+      "AI-powered syllabus parser that turns course PDFs into calendars.",
     description: [
       "Syllaplan turns course syllabi into organized calendars for students juggling multiple classes.",
       "An AI parser built on the Claude API extracts exam dates and deadlines from uploaded syllabus PDFs.",
@@ -82,7 +102,8 @@ export const projects: Project[] = [
   {
     slug: "prereqpilot",
     title: "PrereqPilot",
-    tagline: "Course planner that turns completed coursework into optimized degree paths.",
+    tagline:
+      "Course planner that turns completed coursework into optimized degree paths.",
     description: [
       "PrereqPilot helps students navigate prerequisite structures and plan their academic path.",
       "It takes completed coursework and prerequisite chains and turns them into optimized degree paths.",
@@ -98,7 +119,8 @@ export const projects: Project[] = [
   {
     slug: "scriverly",
     title: "Scriverly",
-    tagline: "AI writing assistant with grammar, style, and originality checks.",
+    tagline:
+      "AI writing assistant with grammar, style, and originality checks.",
     description: [
       "Scriverly is an AI writing assistant for students and essay writers.",
       "It combines grammar, style, and originality checks with LLM-powered rewrites.",
@@ -114,7 +136,8 @@ export const projects: Project[] = [
   {
     slug: "pnc-banking-platform",
     title: "Engineering at PNC Bank",
-    tagline: "Web applications and backend services in a regulated banking environment.",
+    tagline:
+      "Web applications and backend services in a regulated banking environment.",
     description: [
       "As part of PNC Bank's Technology Development Program, I rotate through teams that run distributed banking systems used by millions of customers.",
       "I designed and shipped an internal web app now used by multiple teams, owning it from interface to API integration.",
@@ -122,13 +145,22 @@ export const projects: Project[] = [
     ],
     year: "2026",
     role: "Software Engineer, Technology Development Program",
-    tags: ["Java", "Spring Boot", "React", "Angular", "Vue", "Next.js", "CI/CD"],
+    tags: [
+      "Java",
+      "Spring Boot",
+      "React",
+      "Angular",
+      "Vue",
+      "Next.js",
+      "CI/CD",
+    ],
     links: {},
   },
   {
     slug: "ama-commerce",
     title: "AMA Commerce Platform",
-    tagline: "Membership and e-commerce platform for a national marketing organization.",
+    tagline:
+      "Membership and e-commerce platform for a national marketing organization.",
     description: [
       "Built and maintained the membership and e-commerce platform for the American Marketing Association using PHP, WordPress, WooCommerce, and MySQL.",
       "Engineered member and checkout features for a platform with thousands of members, contributing to 25% revenue growth.",
@@ -136,7 +168,15 @@ export const projects: Project[] = [
     ],
     year: "2022",
     role: "Web Developer",
-    tags: ["PHP", "WordPress", "WooCommerce", "JavaScript", "TypeScript", "AWS", "MySQL"],
+    tags: [
+      "PHP",
+      "WordPress",
+      "WooCommerce",
+      "JavaScript",
+      "TypeScript",
+      "AWS",
+      "MySQL",
+    ],
     links: {},
   },
   {
@@ -158,23 +198,25 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "cardcrafty",
-    title: "Cardcrafty",
-    tagline: "Flashcard web app for students, built with React and Supabase.",
+    slug: "kinlight",
+    title: "Kinlight",
+    tagline:
+      "Kinlight keeps your family aligned without feeling clinical. Share routines, coordinate care, and keep everyone informed in a calm, private space that feels like it was made for people, not patients.",
     description: [
-      "Created Cardcrafty, a flashcard web application designed to help students study and retain information effectively through spaced repetition and interactive features.",
-      "Built the frontend using React and TypeScript, providing a user-friendly interface for creating, organizing, and reviewing flashcards across various subjects.",
-      "Implemented backend functionality with Node.js and Supabase, enabling secure user authentication, data storage, and real-time synchronization of flashcard decks.",
-      "Deployed the application on Vercel, ensuring fast load times and a seamless user experience for students accessing their flashcards from any device.",
+      "Created Kinlight, a platform that helps families coordinate care and share routines in a private, user-friendly environment.",
+      "Implemented features such as routine sharing, care coordination, and real-time updates to ensure that all family members are informed and aligned.",
+      "Built the frontend using React and Next.js, providing a seamless and intuitive user experience for families to manage their care routines effectively.",
+      "Developed the backend with Node.js and Supabase, ensuring secure user authentication, data storage, and real-time synchronization of family care information.",
+      "Deployed the application on Vercel, ensuring fast load times and a reliable user experience for families accessing the platform from any device.",
     ],
     year: "2024",
     role: "Full-Stack Developer",
     tags: ["React", "Next.js", "TypeScript", "Node.js", "Vercel", "Supabase"],
     links: {
-      live: "https://www.cardcrafty.com",
-      github: "https://github.com/jamesl1500/cardcrafty",
+      live: "https://www.getkinlight.com",
+      github: "https://github.com/jamesl1500/kinlight",
     },
-  }
+  },
 ];
 
 export function getProject(slug: string): Project | undefined {
